@@ -1,11 +1,11 @@
 [
   {
     "id": 1,
-    "name": "Official",
+    "name": "DebitMyData",
     "addresses": [
       "DHa5vRtz46ENeVdLFjjDSwvWirEejuZrkZ"
     ],
-    "tags": ["Official"],
+    "tags": [],
     "link": "https://pool.debitmydata.io/",
     "country": "US"
   },
