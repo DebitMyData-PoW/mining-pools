@@ -98,5 +98,13 @@
     "tags": ["GoSlimStratum"],
     "link": "https://www.mmfpsolutions.io",
     "country": "US"
+  },
+  {
+    "id": 11,
+    "name": "FoglePool",
+    "addresses": [],
+    "tags": ["/FoglePool/"],
+    "link": "https://pool.fogletech.net/pools/debitmydata",
+    "country": "US"
   }
 ]

@@ -115,6 +115,36 @@
         }
       ],
       "notes": "Its fee is 0% for free members until 30 November 2026: check its site after that."
+    },
+    {
+      "id": 11,
+      "website": "https://pool.fogletech.net/pools/debitmydata",
+      "software": "Custom",
+      "account": false,
+      "username": "YOUR_DMD_ADDRESS.rig1",
+      "modes": [
+        {
+          "label": "Solo",
+          "scheme": "SOLO",
+          "fee": 0,
+          "stratum": [
+            "dmd-stratum.fogletech.net:43351"
+          ],
+          "password": "x",
+          "note": "Direct coinbase rewards mature after 250 confirmations. The 0% trial ends on 2027-01-11 at 03:22:18 UTC, then the fee returns to 1%."
+        },
+        {
+          "label": "PPLNS",
+          "scheme": "PPLNS",
+          "fee": 0,
+          "min_payout": 0.01,
+          "stratum": [
+            "dmd-stratum.fogletech.net:43355"
+          ],
+          "password": "x",
+          "note": "The 0% trial ends on 2026-12-25 at 05:10:16 UTC or earlier if limits are reached. Automatic batches after 250 confirmations. The pool covers network fees. Check availability on the pool page."
+        }
+      ]
     }
   ]
 }
